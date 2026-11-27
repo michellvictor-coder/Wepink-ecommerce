@@ -1,0 +1,14 @@
+.titulo-rosa, .preco-rosa {
+    color: #f50087;
+}
+
+.botao-rosa {
+    background-color: #f50087;
+    color: white;
+    border: none;
+}
+
+.botao-rosa:hover {
+    background-color: #df1685;
+    color: white;
+}

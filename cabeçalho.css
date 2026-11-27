@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+.aviso {
+    background-color: #f50087;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+}
+
+header {
+    background-color: white;
+    padding: 15px 8%;
+}
+
+header .row {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.logo {
+    color: #df1685;
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+header input {
+    border-radius: 25px !important;
+    padding: 12px 18px !important;
+    border: 1px solid #eee !important;
+}
+
+header a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.bonequinho {
+    color: #333 !important;
+    text-decoration: none;
+    font-size: 23px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.bonequinho:hover {
+    color: #f50087 !important;
+    cursor: pointer;
+}
+
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #eee;
+    padding: 5px 0 12px;
+}
+
+.navbar-nav {
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-link {
+    color: #333 !important;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: #ec1689 !important;
+}
+
+.rodape {
+    background-color: #ffffff;
+    border-top: 1px solid #eee;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin-top: 50px;
+    color: #555;
+    font-size: 13px;
+}
+
+.logo-rodape {
+    color: #df1685;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    margin-bottom: 10px;
+}
+
+.frase-rodape {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.titulo-redes {
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.redes {
+    display: flex;
+    gap: 10px;
+}
+
+.redes a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid #f50087;
+    color: #f50087;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    background-color: #f50087;
+    color: white;
+}
+
+.rodape h6 {
+    color: #333;
+    font-weight: bold;
+    font-size: 12px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.lista-rodape {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-rodape li {
+    margin-bottom: 8px;
+}
+
+.lista-rodape a {
+    color: #666;
+    text-decoration: none;
+}
+
+.lista-rodape a:hover {
+    color: #f50087;
+}
+
+.texto-rodape {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.icone-contato {
+    color: #f50087;
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+.voltar-topo {
+    display: block;
+    background-color: #f50087;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.voltar-topo:hover {
+    background-color: #df1685;
+    color: white;
+}

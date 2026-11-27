@@ -1,0 +1,48 @@
+.login-area {
+    padding: 80px 20px;
+    background-color: white;
+}
+
+.login-area h5 {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-transform: lowercase;
+}
+
+.login-area .form-control {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.login-area .form-control:focus {
+    border-color: #f50087;
+    box-shadow: 0 0 5px #f8b5d8;
+}
+
+.btn-pink {
+    background-color: #f50087;
+    color: white;
+    border: none;
+    padding: 12px;
+}
+
+.btn-pink:hover { background-color: #df1685; color: white; }
+
+.btn-outline-pink {
+    color: #f50087;
+    border: 1px solid #f50087;
+    padding: 12px;
+}
+
+.btn-outline-pink:hover { background-color: #f50087; color: white; }
+
+.link-pink {
+    color: #f50087;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.link-pink:hover { text-decoration: underline; }
+
